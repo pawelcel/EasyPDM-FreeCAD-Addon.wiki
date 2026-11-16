@@ -39,3 +39,14 @@ its components — into your download folder and opens it. A file already there 
 revision is not downloaded again; when the folder holds an older revision of an item, it asks
 before downloading the newer one. A summary at the end says what was downloaded and what was
 skipped.
+
+## Drawing sheets
+
+The EasyPDM A3, A2 and A1 sheets come with the add-on: `freecad/EasyPDM/templates/` in its
+folder inside FreeCAD's `Mod` folder (also
+[in the repository](https://github.com/pawelcel/EasyPDM-FreeCAD/tree/main/freecad/EasyPDM/templates)).
+Start a drawing with **TechDraw → Insert page using template** and one of them; Upload fills its
+title block in, and **Refresh drawing sheet** does it without uploading. A document with an
+ordinary TechDraw page is offered the EasyPDM sheet on upload. What the title block shows, and
+the SolidWorks sheets: [Drawing sheets](https://github.com/pawelcel/EasyPDM/wiki/CAD-Integrations#drawing-sheets)
+on the EasyPDM wiki.

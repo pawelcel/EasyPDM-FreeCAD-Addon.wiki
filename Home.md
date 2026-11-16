@@ -20,7 +20,7 @@ Everything EasyPDM adds sits in three places:
 1. [Installation](Installation) — add the repository to the Addon Manager, install, set the server
 2. [Signing in](Signing-in) — approve FreeCAD in the browser, once
 3. [Document panel](Document-panel) — the item, the lock, outdated components
-4. [Upload and Download](Upload-and-Download) — sending and fetching, and when Upload refuses
+4. [Upload and Download](Upload-and-Download) — sending and fetching, and when Upload refuses; where the drawing sheets are
 
 Works with FreeCAD 1.0 and later. Most of it works with any EasyPDM server; signing in through
 the browser, opening the item itself in the browser and the outdated-component check need
