@@ -1,0 +1,41 @@
+# Upload and Download
+
+## Upload
+
+**EasyPDM → Upload** (first toolbar button, or the Upload button in the document panel) sends
+the active document to EasyPDM:
+
+1. FreeCAD saves the document (a new one asks where first).
+2. It checks that the document and its components are not older than their files in
+   EasyPDM — see below.
+3. A document that is not an EasyPDM item yet opens a form in your browser: a new item, or
+   attach to an existing one. An item it already belongs to is uploaded straight away, as
+   its next version (a released item asks whether to start a new revision).
+4. The document is saved under its EasyPDM name in your download folder and uploaded, with a
+   preview and, when chosen, a STEP and a drawing's PDF; mass and material go into the item; the EasyPDM
+   drawing sheet is filled in.
+
+For an assembly, new components are created the same way first, one browser form after
+another, and the assembly's BOM is set from its links. The progress shows in the EasyPDM tab
+in the browser.
+
+### When Upload refuses
+
+If the document or one of its components is **older than its file in EasyPDM** — someone
+uploaded a newer one while you worked — Upload sends nothing and says which:
+
+![Upload refusing because a component has a newer file in EasyPDM](images/upload-blocked.png)
+
+Download the newest files (below), check your assembly with them, then upload again. This
+keeps an assembly built on outdated parts out of EasyPDM, and keeps your upload from
+overwriting someone else's newer file. The [document panel](Document-panel) shows the same
+before you even try.
+
+## Download
+
+**EasyPDM → Download** (second toolbar button): EasyPDM opens in the browser, you pick the
+part or assembly there, and FreeCAD downloads its current revision — for an assembly with all
+its components — into your download folder and opens it. A file already there at the same
+revision is not downloaded again; when the folder holds an older revision of an item, it asks
+before downloading the newer one. A summary at the end says what was downloaded and what was
+skipped.
