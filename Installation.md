@@ -7,7 +7,7 @@ EasyPDM for FreeCAD comes from its own repository through FreeCAD's **Addon Mana
 **Edit → Preferences → Addon Manager**, under **Custom repositories**:
 
 1. click **+** to add a row,
-2. paste `https://github.com/pawelcel/EasyPDM-FreeCAD` as the repository URL and `main` as the
+2. paste `https://github.com/pawelcel/EasyPDM-FreeCAD-Addon` as the repository URL and `main` as the
    branch,
 3. **OK**.
 
@@ -20,7 +20,7 @@ Updates arrive the same way: the Addon Manager offers them when the repository h
 version. **After an update, restart FreeCAD** — until then the previous version keeps running.
 
 Without the Addon Manager: unpack the zip from the
-[latest release](https://github.com/pawelcel/EasyPDM-FreeCAD/releases) into the `Mod` folder of
+[latest release](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/releases) into the `Mod` folder of
 FreeCAD's user data — for FreeCAD 1.1 `%APPDATA%\FreeCAD\v1-1\Mod` on Windows,
 `~/.local/share/FreeCAD/v1-1/Mod` on Linux, `~/Library/Application Support/FreeCAD/v1-1/Mod` on
 macOS — and restart FreeCAD.

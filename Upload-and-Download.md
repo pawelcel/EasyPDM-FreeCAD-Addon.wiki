@@ -44,7 +44,7 @@ skipped.
 
 The EasyPDM A3, A2 and A1 sheets come with the add-on: `freecad/EasyPDM/templates/` in its
 folder inside FreeCAD's `Mod` folder (also
-[in the repository](https://github.com/pawelcel/EasyPDM-FreeCAD/tree/main/freecad/EasyPDM/templates)).
+[in the repository](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/tree/main/freecad/EasyPDM/templates)).
 Start a drawing with **TechDraw → Insert page using template** and one of them; Upload fills its
 title block in, and **Refresh drawing sheet** does it without uploading. A document with an
 ordinary TechDraw page is offered the EasyPDM sheet on upload. What the title block shows, and

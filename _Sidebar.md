@@ -8,7 +8,7 @@
 
 **Elsewhere**
 
-- [Source & issues](https://github.com/pawelcel/EasyPDM-FreeCAD)
-- [Releases](https://github.com/pawelcel/EasyPDM-FreeCAD/releases)
-- [Changelog](https://github.com/pawelcel/EasyPDM-FreeCAD/blob/main/CHANGELOG.md)
+- [Source & issues](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon)
+- [Releases](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/releases)
+- [Changelog](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/blob/main/CHANGELOG.md)
 - [EasyPDM wiki](https://github.com/pawelcel/EasyPDM/wiki)
