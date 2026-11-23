@@ -52,7 +52,8 @@ the SolidWorks sheets: [Drawing sheets](https://github.com/pawelcel/EasyPDM/wiki
 on the EasyPDM wiki.
 
 On an **assembly's** drawing, the first sheet also gets a **parts list** above the processes
-table — number, drawing number and quantity of each component, numbered as the assembly's
+table — number, drawing number, manufacturer / standard, order numbers and quantity of each
+component, numbered as the assembly's
 structure in EasyPDM — and every **balloon** is set to the number of the component its arrow
 points at, so you can place balloons with any text and Upload or Refresh drawing sheet numbers
 them. A long list continues in a column to the left; text too long for a title block field is
