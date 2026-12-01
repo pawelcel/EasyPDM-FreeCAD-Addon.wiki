@@ -13,7 +13,8 @@ the active document to EasyPDM:
    its next version (a released item asks whether to start a new revision).
 4. The document is saved under its EasyPDM name in your download folder and uploaded, with a
    preview and, when chosen, a STEP and a drawing's PDF; mass and material go into the item; the EasyPDM
-   drawing sheet is filled in.
+   drawing sheet is filled in. With the STEP goes a light 3D model that EasyPDM 0.11 and later
+   turn in the browser ([Turning the model in 3D](https://github.com/pawelcel/EasyPDM/wiki/Using-EasyPDM#turning-the-model-in-3d)).
 
 For an assembly, new components are created the same way first, one browser form after
 another, and the assembly's BOM is set from its links. The progress shows in the EasyPDM tab
