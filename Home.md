@@ -12,7 +12,7 @@ Everything EasyPDM adds sits in three places:
 | Where | What is there |
 |---|---|
 | **EasyPDM menu** | Upload, Download, the document panel, the lock, the drawing sheet, Log in / Log out, and at the top who is signed in |
-| **EasyPDM toolbar** | Upload, Download, the document panel, the lock, Log in / Log out |
+| **EasyPDM toolbar** | Upload, Download, Folder, the document panel, the lock, Log in / Log out |
 | **Document panel** (beside the model tree) | the active document's item, its buttons, and for an assembly the state of every component |
 
 ## Pages

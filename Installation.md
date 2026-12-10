@@ -33,7 +33,8 @@ Pick **EasyPDM** in the workbench list. Then **Edit → Preferences → EasyPDM*
 
 - **Server address** — your EasyPDM server, e.g. `http://192.168.1.10:5000`.
 - **Download folder** — where downloads go and where uploaded documents are saved under
-  their EasyPDM name. Leave it empty and FreeCAD asks once, the first time it needs it.
+  their EasyPDM name. The **Folder** button on the EasyPDM toolbar sets the same thing; left
+  empty, FreeCAD asks once, the first time it needs it, and keeps the answer.
 - **EasyPDM menu in every workbench** — the EasyPDM menu also in Part Design, Assembly and
   the rest, not only in the EasyPDM workbench. Off by default.
 - **Login kept in** — where your login is stored (Windows: the user's protected storage;

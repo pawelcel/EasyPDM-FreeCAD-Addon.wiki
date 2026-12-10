@@ -1,6 +1,6 @@
 # Document panel
 
-**EasyPDM → Document panel** (the third toolbar button) opens a panel beside the model tree.
+**EasyPDM → Document panel** (the fourth toolbar button) opens a panel beside the model tree.
 It follows the active document: switch to another document and it shows that one.
 
 ![The document panel for a part](images/panel-part.png)

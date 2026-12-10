@@ -41,6 +41,16 @@ revision is not downloaded again; when the folder holds an older revision of an 
 before downloading the newer one. A summary at the end says what was downloaded and what was
 skipped.
 
+## The download folder
+
+Upload and Download work in one folder and do not ask for it each time. **EasyPDM → Folder**
+(third toolbar button) chooses it with the system's folder dialog; a message confirms the new
+folder, and the next Upload and Download use it. It is the same setting as **Download folder**
+in Edit → Preferences → EasyPDM. While no folder is set, the first Upload or Download asks
+once and keeps the answer.
+
+![The Folder button on the EasyPDM toolbar](images/folder-button.png)
+
 ## Drawing sheets
 
 The EasyPDM A3, A2 and A1 sheets come with the add-on: `freecad/EasyPDM/templates/` in its
