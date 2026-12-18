@@ -3,7 +3,8 @@
 **EasyPDM → Log in…** (or the last toolbar button). FreeCAD never sees your password: you
 approve the sign-in in the browser where you are already logged in to EasyPDM.
 
-1. Check the server address and click **Log in in the browser**.
+1. Enter your server's address the first time (for example `http://192.168.1.10:5000`; later it
+   is filled in) and click **Log in in the browser**.
 2. FreeCAD shows a code and EasyPDM opens in your browser:
 
    ![FreeCAD's sign-in window showing the code](images/login-dialog.png)
@@ -11,6 +12,9 @@ approve the sign-in in the browser where you are already logged in to EasyPDM.
 3. Check that the browser shows **the same code** and click **Allow**:
 
    ![EasyPDM in the browser asking whether to let FreeCAD sign in](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM/images/device-login.png)
+
+   EasyPDM also shows the address of the computer that asked — in red when it is not the
+   computer you are approving it on. Deny a request you did not start.
 
 FreeCAD then stays signed in, also after a restart, until you log out. The login is a token
 of its own, listed under **Settings → Users** in EasyPDM, where it can be revoked; it is kept
