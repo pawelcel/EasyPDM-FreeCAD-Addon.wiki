@@ -52,3 +52,10 @@ uploaded the newer file and when. A line above the list says how many are outdat
 How it knows: every Upload writes a version mark into the document, which stays the same when
 FreeCAD saves the file again unchanged. Files uploaded before EasyPDM 0.9 are recognised by
 their content until their next upload.
+
+## Report a problem
+
+**Report a problem**, here, on the toolbar and in the EasyPDM menu, opens the document's item in the
+browser with EasyPDM's report form on it: say what is wrong and add a photo or a file. What happens
+next is in [Report a problem](https://github.com/pawelcel/EasyPDM/wiki/Using-EasyPDM#report-a-problem)
+on the EasyPDM wiki. Needs EasyPDM 26.12.18.
